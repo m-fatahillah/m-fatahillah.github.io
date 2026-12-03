@@ -19,7 +19,7 @@ window.PORTFOLIO_DATA = {
     location: "Malang, Indonesia (WIB • UTC+7)",
     email: "fatahcrown789@gmail.com",
     githubUrl: "https://github.com/m-fatahillah",
-    linkedinUrl: "https://linkedin.com/in/m-fatahillah",
+    linkedinUrl: "https://www.linkedin.com/in/muhammad-fatahillah-athabrani-b4096439a/",
     resumeUrl: "#",
     metrics: [
       { value: "Sign.L", label: "Active Mobile ML" },
@@ -47,8 +47,8 @@ window.PORTFOLIO_DATA = {
   ],
 
   marqueeTech: [
-    "Flutter", "Dart", "TensorFlow Lite", "PHP 8.2", "Laravel", 
-    "Vue.js 3", "Inertia.js", "PostgreSQL", "Docker", "Nginx", 
+    "Flutter", "Dart", "TensorFlow Lite", "PHP 8.2", "Laravel",
+    "Vue.js 3", "Inertia.js", "PostgreSQL", "Docker", "Nginx",
     "Leaflet Maps", "Provider", "Python", "Scikit-Learn", "Git"
   ],
 
